@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+.app{
+    background:linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+    min-height: 100vh;  
+}
+.h1{
+    color:white;
+    margin:0px;
+    text-align:center;
+}
+.container{
+    max-width:1080px;
+    margin:0 auto;
+    padding:40px 20px;
+}
+.row{
+    display:flex;
+}
+.history{
+    margin-top:30px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.history svg{
+    color:white;
+}
+.boxcontent .number{
+    
+    font-weight: bold;
+    color: white;
+    font-size: 25px;
+}
+.boxcontent h3{
+    margin: 0;
+    color: rgb(224 231 255 / var(--tw-text-opacity, 1));
+    font-weight: normal;
+    font-size: 16px;
+}
+.box svg{
+    padding: 0.75rem;
+    background: rgb(255 255 255 / var(--tw-bg-opacity, 0.2));
+    border-radius: 10px;
+}
+.box{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width:30%;
+    background: rgb(255 255 255 / var(--tw-bg-opacity, 0.1));
+    padding: 0.75rem;
+    border-radius: 10px;
+}
+.addtask{
+    padding: 0.75rem;
+    background: white;
+    border-radius: 10px;
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.inputtask{
+    height: 30px;
+    padding: 10px;
+    font-size: 16px;
+    font-family: 'Inter';
+    outline: none;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    width: 100%;
+}
+.addbtn{
+    width: 200px;
+    background: rgb(79 70 229);
+    cursor:pointer;
+    height: 52px;
+    border: 0px;
+    color: white;
+    font-family: inter;
+    font-size: 16px;
+    border-radius: 10px;
+}
+.addbtn:hover{
+    background: rgb(67 56 202);
+}
+.tasklists{
+    background: white;
+    border-radius: 10px;
+    margin-top: 30px;
+    overflow: hidden;
+}
+.tabs{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    border-bottom: 1px solid #ddd;
+}
+.tabs button {
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+    border: 0px;
+    background: transparent;
+}
+.tablinks{
+    cursor:pointer;
+}
+.tablinks.active{
+    border-bottom: 2px solid rgb(79 70 229);
+}
+div#alltasks {
+    padding: 2rem;
+}
+
+div#alltasks p {
+    margin: 0px;
+    font-family: 'Inter';
+    font-size: 14px;
+}
+.notask{
+    text-align:center;
+    color:red;
+}
+.task{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #ddd;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 0.75rem;
+}
+.task label {
+    display: flex;
+}
+.taskname{
+    margin: 0px !important;
+    margin-left: 10px !important;
+    font-family: inter !important;
+    font-size: 14px;
+}
+.delbtn {
+    color: red;
+    font-size: 17px;
+}
+.delbtn:hover {
+    color: black;
+    cursor:pointer;
+}
+.task label {
+    display: flex;
+}
+.task input{
+    margin:0px;
+}
+.delbtn {
+    border: 0px;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+}
