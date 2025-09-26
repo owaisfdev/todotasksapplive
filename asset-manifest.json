@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/todotasksapplive/static/css/main.3eacc2f0.css",
+    "main.js": "/todotasksapplive/static/js/main.fa3d75a2.js",
+    "static/js/453.2c4d6784.chunk.js": "/todotasksapplive/static/js/453.2c4d6784.chunk.js",
+    "index.html": "/todotasksapplive/index.html",
+    "main.3eacc2f0.css.map": "/todotasksapplive/static/css/main.3eacc2f0.css.map",
+    "main.fa3d75a2.js.map": "/todotasksapplive/static/js/main.fa3d75a2.js.map",
+    "453.2c4d6784.chunk.js.map": "/todotasksapplive/static/js/453.2c4d6784.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3eacc2f0.css",
+    "static/js/main.fa3d75a2.js"
+  ]
+}
